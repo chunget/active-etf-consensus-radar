@@ -9,9 +9,9 @@
       "AI Server"
     ],
     "size": "mega",
-    "prior": 67,
-    "flow1": 0.22,
-    "flow20": 3.35,
+    "prior": 70,
+    "flow1": -2.38,
+    "flow20": 5.85,
     "valueTilt": 3
   },
   {
@@ -24,9 +24,9 @@
       "AI Server"
     ],
     "size": "mid",
-    "prior": 88,
-    "flow1": 7.6,
-    "flow20": 18.71,
+    "prior": 95,
+    "flow1": -6.24,
+    "flow20": 23.59,
     "valueTilt": 1
   },
   {
@@ -39,9 +39,9 @@
       "AI Server"
     ],
     "size": "mid",
-    "prior": 53,
-    "flow1": 5.04,
-    "flow20": -6.72,
+    "prior": 59,
+    "flow1": -5.82,
+    "flow20": -2.39,
     "valueTilt": 0
   },
   {
@@ -55,8 +55,8 @@
     ],
     "size": "mid",
     "prior": 95,
-    "flow1": 6.87,
-    "flow20": 41.89,
+    "flow1": 0.48,
+    "flow20": 49.12,
     "valueTilt": -2
   },
   {
@@ -69,9 +69,9 @@
       "AI Server"
     ],
     "size": "large",
-    "prior": 75,
-    "flow1": 9.78,
-    "flow20": 9.29,
+    "prior": 81,
+    "flow1": -2.83,
+    "flow20": 13.74,
     "valueTilt": 2
   },
   {
@@ -84,8 +84,8 @@
     ],
     "size": "large",
     "prior": 52,
-    "flow1": 1.65,
-    "flow20": -7.33,
+    "flow1": -2.88,
+    "flow20": -7.06,
     "valueTilt": 1
   },
   {
@@ -98,9 +98,9 @@
       "手機復甦"
     ],
     "size": "mega",
-    "prior": 58,
-    "flow1": 1.79,
-    "flow20": -2.98,
+    "prior": 61,
+    "flow1": -2.19,
+    "flow20": -0.67,
     "valueTilt": 5
   },
   {
@@ -113,9 +113,9 @@
       "降息交易"
     ],
     "size": "large",
-    "prior": 44,
-    "flow1": -1.45,
-    "flow20": -12.54,
+    "prior": 45,
+    "flow1": -4.04,
+    "flow20": -11.82,
     "valueTilt": 8
   },
   {
@@ -128,9 +128,9 @@
       "降息交易"
     ],
     "size": "large",
-    "prior": 48,
-    "flow1": -1.47,
-    "flow20": -10.27,
+    "prior": 50,
+    "flow1": -3.88,
+    "flow20": -8.87,
     "valueTilt": 9
   },
   {
@@ -143,8 +143,8 @@
     ],
     "size": "large",
     "prior": 76,
-    "flow1": 8.07,
-    "flow20": 10.24,
+    "flow1": -4.19,
+    "flow20": 9.81,
     "valueTilt": 7
   },
   {
@@ -156,9 +156,9 @@
       "AI先進製程"
     ],
     "size": "mid",
-    "prior": 80,
-    "flow1": 4.44,
-    "flow20": 13.03,
+    "prior": 82,
+    "flow1": -6.56,
+    "flow20": 14.32,
     "valueTilt": 0
   },
   {
@@ -171,9 +171,9 @@
       "AI Server"
     ],
     "size": "mega",
-    "prior": 28,
-    "flow1": -0.76,
-    "flow20": -24.64,
+    "prior": 29,
+    "flow1": -7.81,
+    "flow20": -23.44,
     "valueTilt": -3
   },
   {
@@ -186,8 +186,8 @@
     ],
     "size": "mega",
     "prior": 40,
-    "flow1": -1.98,
-    "flow20": -15.79,
+    "flow1": -3.66,
+    "flow20": -15.87,
     "valueTilt": 2
   },
   {
@@ -200,9 +200,9 @@
       "AI Server"
     ],
     "size": "mega",
-    "prior": 70,
-    "flow1": 1.09,
-    "flow20": 5.71,
+    "prior": 74,
+    "flow1": -7.82,
+    "flow20": 8.8,
     "valueTilt": 0
   },
   {
@@ -215,9 +215,9 @@
       "能源電力"
     ],
     "size": "large",
-    "prior": 76,
-    "flow1": 0.04,
-    "flow20": 10.27,
+    "prior": 89,
+    "flow1": -3.32,
+    "flow20": 19.48,
     "valueTilt": -4
   },
   {
@@ -230,9 +230,9 @@
       "航太"
     ],
     "size": "mid",
-    "prior": 70,
-    "flow1": -1.13,
-    "flow20": 5.86,
+    "prior": 83,
+    "flow1": -2.12,
+    "flow20": 14.79,
     "valueTilt": -2
   },
   {
@@ -245,9 +245,9 @@
       "AI Server"
     ],
     "size": "large",
-    "prior": 56,
-    "flow1": 5.78,
-    "flow20": -4.29,
+    "prior": 77,
+    "flow1": -4.47,
+    "flow20": 10.77,
     "valueTilt": 4
   },
   {
@@ -259,9 +259,9 @@
       "金融"
     ],
     "size": "mega",
-    "prior": 50,
-    "flow1": -1.29,
-    "flow20": -8.86,
+    "prior": 54,
+    "flow1": -0.95,
+    "flow20": -5.78,
     "valueTilt": 8
   },
   {
@@ -273,9 +273,9 @@
       "航太"
     ],
     "size": "large",
-    "prior": 66,
-    "flow1": 0.41,
-    "flow20": 3.06,
+    "prior": 72,
+    "flow1": -0.8,
+    "flow20": 7.02,
     "valueTilt": 3
   },
   {
@@ -287,9 +287,9 @@
       "能源電力"
     ],
     "size": "large",
-    "prior": 72,
-    "flow1": 0.9,
-    "flow20": 7.4,
+    "prior": 67,
+    "flow1": -5.86,
+    "flow20": 3.66,
     "valueTilt": 2
   }
 ]
