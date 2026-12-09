@@ -1,88 +1,88 @@
 {
-  "date": "2026/12/07",
-  "period": "11/06-12/07",
+  "date": "2026/12/08",
+  "period": "11/09-12/08",
   "increases": [
     {
       "code": "3661",
       "name": "世芯-KY",
-      "change": 31.35
+      "change": 21.35
     },
     {
       "code": "PLTR",
       "name": "Palantir",
-      "change": 10.71
-    },
-    {
-      "code": "AVGO",
-      "name": "Broadcom",
-      "change": 5.63
+      "change": 9
     },
     {
       "code": "GE",
       "name": "GE Aerospace",
-      "change": 2.9
+      "change": -0.25
+    },
+    {
+      "code": "AVGO",
+      "name": "Broadcom",
+      "change": -2.33
     },
     {
       "code": "TSLA",
       "name": "Tesla",
-      "change": 2.76
+      "change": -3.53
     },
     {
       "code": "3017",
       "name": "奇鋐",
-      "change": 1.18
+      "change": -6.27
     },
     {
-      "code": "MU",
-      "name": "Micron",
-      "change": -1.72
+      "code": "2330",
+      "name": "台積電",
+      "change": -6.78
     },
     {
-      "code": "CEG",
-      "name": "Constellation Energy",
-      "change": -2.54
+      "code": "JPM",
+      "name": "JPMorgan Chase",
+      "change": -8.93
     }
   ],
   "decreases": [
     {
       "code": "NVDA",
       "name": "NVIDIA",
-      "change": -29.77
-    },
-    {
-      "code": "3653",
-      "name": "健策",
-      "change": -18.54
-    },
-    {
-      "code": "2881",
-      "name": "富邦金",
-      "change": -18.24
-    },
-    {
-      "code": "2882",
-      "name": "國泰金",
-      "change": -15.41
-    },
-    {
-      "code": "MSFT",
-      "name": "Microsoft",
-      "change": -13.41
-    },
-    {
-      "code": "2382",
-      "name": "廣達",
-      "change": -11.64
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "change": -10.46
+      "change": -27.2
     },
     {
       "code": "1303",
       "name": "南亞",
-      "change": -9.89
+      "change": -19.2
+    },
+    {
+      "code": "2881",
+      "name": "富邦金",
+      "change": -17.97
+    },
+    {
+      "code": "6510",
+      "name": "精測",
+      "change": -15.8
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "change": -15.72
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "change": -15.69
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "change": -13.36
+    },
+    {
+      "code": "CEG",
+      "name": "Constellation Energy",
+      "change": -12.9
     }
   ]
 }
