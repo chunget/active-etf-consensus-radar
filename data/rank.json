@@ -1,21 +1,21 @@
 {
-  "date": "2026/12/14",
-  "period": "11/13-12/14",
+  "date": "2026/12/15",
+  "period": "11/13-12/15",
   "increases": [
     {
       "code": "3661",
       "name": "世芯-KY",
-      "change": 10.38
+      "change": 13.77
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "change": 10.73
     },
     {
       "code": "PLTR",
       "name": "Palantir",
       "change": 4.7
-    },
-    {
-      "code": "3653",
-      "name": "健策",
-      "change": 4.36
     },
     {
       "code": "GE",
@@ -30,29 +30,29 @@
     {
       "code": "2382",
       "name": "廣達",
-      "change": 0.19
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "change": -4.35
+      "change": -1.52
     },
     {
       "code": "MU",
       "name": "Micron",
       "change": -4.97
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "change": -5.94
     }
   ],
   "decreases": [
     {
-      "code": "6510",
-      "name": "精測",
-      "change": -30.45
-    },
-    {
       "code": "1303",
       "name": "南亞",
-      "change": -26.46
+      "change": -28.68
+    },
+    {
+      "code": "6510",
+      "name": "精測",
+      "change": -25.27
     },
     {
       "code": "NVDA",
@@ -62,17 +62,17 @@
     {
       "code": "2881",
       "name": "富邦金",
-      "change": -20.72
+      "change": -21.93
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "change": -18.38
     },
     {
       "code": "MSFT",
       "name": "Microsoft",
       "change": -18.11
-    },
-    {
-      "code": "2308",
-      "name": "台達電",
-      "change": -16.07
     },
     {
       "code": "CEG",
