@@ -9,9 +9,9 @@
       "AI Server"
     ],
     "size": "mega",
-    "prior": 52,
-    "flow1": 1,
-    "flow20": -6.82,
+    "prior": 62,
+    "flow1": 3.47,
+    "flow20": -0.15,
     "valueTilt": 3
   },
   {
@@ -24,9 +24,9 @@
       "AI Server"
     ],
     "size": "mid",
-    "prior": 44,
-    "flow1": 7.03,
-    "flow20": -13.08,
+    "prior": 70,
+    "flow1": 9.32,
+    "flow20": 5.52,
     "valueTilt": 1
   },
   {
@@ -39,9 +39,9 @@
       "AI Server"
     ],
     "size": "mid",
-    "prior": 75,
-    "flow1": 4.27,
-    "flow20": 9.52,
+    "prior": 95,
+    "flow1": 9.99,
+    "flow20": 33.78,
     "valueTilt": 0
   },
   {
@@ -54,9 +54,9 @@
       "AI先進製程"
     ],
     "size": "mid",
-    "prior": 81,
-    "flow1": 9.9,
-    "flow20": 13.8,
+    "prior": 95,
+    "flow1": -0.33,
+    "flow20": 24.44,
     "valueTilt": -2
   },
   {
@@ -69,9 +69,9 @@
       "AI Server"
     ],
     "size": "large",
-    "prior": 50,
-    "flow1": 5.66,
-    "flow20": -8.4,
+    "prior": 67,
+    "flow1": 6.59,
+    "flow20": 3.5,
     "valueTilt": 2
   },
   {
@@ -83,9 +83,9 @@
       "AI Server"
     ],
     "size": "large",
-    "prior": 61,
-    "flow1": 2.13,
-    "flow20": -0.38,
+    "prior": 66,
+    "flow1": 2.46,
+    "flow20": 3.05,
     "valueTilt": 1
   },
   {
@@ -98,9 +98,9 @@
       "手機復甦"
     ],
     "size": "mega",
-    "prior": 56,
-    "flow1": 2.91,
-    "flow20": -4.07,
+    "prior": 59,
+    "flow1": 1.89,
+    "flow20": -2.04,
     "valueTilt": 5
   },
   {
@@ -113,9 +113,9 @@
       "降息交易"
     ],
     "size": "large",
-    "prior": 37,
-    "flow1": 4.26,
-    "flow20": -17.79,
+    "prior": 45,
+    "flow1": 6.53,
+    "flow20": -11.82,
     "valueTilt": 8
   },
   {
@@ -128,9 +128,9 @@
       "降息交易"
     ],
     "size": "large",
-    "prior": 38,
-    "flow1": 0.22,
-    "flow20": -17.45,
+    "prior": 50,
+    "flow1": 4.07,
+    "flow20": -8.7,
     "valueTilt": 9
   },
   {
@@ -142,9 +142,9 @@
       "循環復甦"
     ],
     "size": "large",
-    "prior": 30,
-    "flow1": 5.09,
-    "flow20": -22.68,
+    "prior": 54,
+    "flow1": 9.95,
+    "flow20": -5.69,
     "valueTilt": 7
   },
   {
@@ -156,9 +156,9 @@
       "AI先進製程"
     ],
     "size": "mid",
-    "prior": 25,
-    "flow1": 3.43,
-    "flow20": -27.62,
+    "prior": 38,
+    "flow1": 3.32,
+    "flow20": -16.95,
     "valueTilt": 0
   },
   {
