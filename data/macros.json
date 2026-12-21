@@ -8,7 +8,7 @@
     "previous": 4.1,
     "unit": "%",
     "releasedAt": "2026-11-01T00:00:00Z",
-    "fresh": true,
+    "fresh": false,
     "kind": "inflation"
   },
   {
@@ -20,7 +20,7 @@
     "previous": 2.9,
     "unit": "%",
     "releasedAt": "2026-11-01T00:00:00Z",
-    "fresh": true,
+    "fresh": false,
     "kind": "inflation"
   },
   {
@@ -39,11 +39,11 @@
     "id": "us-yield",
     "region": "US",
     "name": "美國 10 年期殖利率",
-    "actual": 4.9,
-    "expected": 4.91,
-    "previous": 4.84,
+    "actual": 4.99,
+    "expected": 4.89,
+    "previous": 4.9,
     "unit": "%",
-    "releasedAt": "2026-12-16T00:00:00Z",
+    "releasedAt": "2026-12-17T00:00:00Z",
     "fresh": true,
     "kind": "yield"
   },
@@ -51,11 +51,11 @@
     "id": "tw-tech-momentum",
     "region": "TW",
     "name": "台灣追蹤股 20 日動能",
-    "actual": 2.27,
+    "actual": 10.4,
     "expected": 0,
-    "previous": 2.36,
+    "previous": 10.13,
     "unit": "%",
-    "releasedAt": "2026-12-18T01:42:45.585Z",
+    "releasedAt": "2026-12-21T01:31:01.677Z",
     "fresh": true,
     "kind": "exports"
   },
@@ -63,11 +63,11 @@
     "id": "active-etf-breadth",
     "region": "TW",
     "name": "主動 ETF 上漲家數比",
-    "actual": 95.1,
+    "actual": 31.7,
     "expected": 50,
     "previous": 50,
     "unit": "%",
-    "releasedAt": "2026-12-18T01:42:44.579Z",
+    "releasedAt": "2026-12-21T01:31:01.021Z",
     "fresh": true,
     "kind": "breadth"
   },
@@ -92,7 +92,7 @@
     "previous": 125.2,
     "unit": "",
     "releasedAt": "2026-12-11T00:00:00Z",
-    "fresh": true,
+    "fresh": false,
     "kind": "dollar"
   }
 ]
