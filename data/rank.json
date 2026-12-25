@@ -1,88 +1,88 @@
 {
-  "date": "2026/12/23",
-  "period": "11/23-12/23",
+  "date": "2026/12/24",
+  "period": "11/25-12/24",
   "increases": [
     {
       "code": "AVGO",
       "name": "Broadcom",
-      "change": 32.98
+      "change": 32.66
     },
     {
       "code": "PLTR",
       "name": "Palantir",
-      "change": 29.11
+      "change": 27.24
     },
     {
       "code": "MU",
       "name": "Micron",
-      "change": 22.43
-    },
-    {
-      "code": "3661",
-      "name": "世芯-KY",
-      "change": 16.5
-    },
-    {
-      "code": "GE",
-      "name": "GE Aerospace",
-      "change": 11.96
+      "change": 26.43
     },
     {
       "code": "CEG",
       "name": "Constellation Energy",
-      "change": 11.16
+      "change": 19.29
     },
     {
-      "code": "2382",
-      "name": "廣達",
-      "change": 10.92
+      "code": "GE",
+      "name": "GE Aerospace",
+      "change": 13.61
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "change": 10.44
     },
     {
       "code": "3653",
       "name": "健策",
-      "change": 7.43
+      "change": 7.42
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "change": 5.34
     }
   ],
   "decreases": [
     {
       "code": "6510",
       "name": "精測",
-      "change": -23.78
+      "change": -30.93
     },
     {
       "code": "1303",
       "name": "南亞",
-      "change": -18.98
+      "change": -24.8
     },
     {
       "code": "3017",
       "name": "奇鋐",
-      "change": -16.9
-    },
-    {
-      "code": "NVDA",
-      "name": "NVIDIA",
-      "change": -9.23
-    },
-    {
-      "code": "MSFT",
-      "name": "Microsoft",
-      "change": -7.24
-    },
-    {
-      "code": "2882",
-      "name": "國泰金",
-      "change": -6.27
-    },
-    {
-      "code": "2308",
-      "name": "台達電",
-      "change": -6.16
+      "change": -16.82
     },
     {
       "code": "2881",
       "name": "富邦金",
-      "change": -5.28
+      "change": -10.11
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "change": -8.61
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "change": -7.59
+    },
+    {
+      "code": "NVDA",
+      "name": "NVIDIA",
+      "change": -4.85
+    },
+    {
+      "code": "MSFT",
+      "name": "Microsoft",
+      "change": -4.76
     }
   ]
 }
