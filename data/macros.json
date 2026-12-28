@@ -55,7 +55,7 @@
     "expected": 0,
     "previous": -6.32,
     "unit": "%",
-    "releasedAt": "2026-12-25T02:44:14.984Z",
+    "releasedAt": "2026-12-28T02:20:17.608Z",
     "fresh": true,
     "kind": "exports"
   },
@@ -67,7 +67,7 @@
     "expected": 50,
     "previous": 50,
     "unit": "%",
-    "releasedAt": "2026-12-25T02:44:14.213Z",
+    "releasedAt": "2026-12-28T02:20:17.112Z",
     "fresh": true,
     "kind": "breadth"
   },
@@ -92,7 +92,7 @@
     "previous": 125.8,
     "unit": "",
     "releasedAt": "2026-12-18T00:00:00Z",
-    "fresh": true,
+    "fresh": false,
     "kind": "dollar"
   }
 ]
